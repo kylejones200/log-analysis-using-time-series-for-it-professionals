@@ -1,10 +1,13 @@
 # Description: Short example for Log Analysis Using Time Series for IT Professionals.
 
 import logging
+from pathlib import Path
 
 import matplotlib.pyplot as plt
 import pandas as pd
 from statsmodels.tsa.arima.model import ARIMA
+
+plt.style.use(Path(__file__).with_name("article.mplstyle"))
 
 
 def main():
